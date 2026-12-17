@@ -45,7 +45,7 @@ def setup_waveguide_and_pulse(gamma, D):
 
     # Pulse
     v_min, v_max, v0 = c/4000e-9, c/400e-9, c/1560e-9
-    e_p, t_fwhm = 100e-12, 210e-15
+    e_p, t_fwhm = 80e-12, 210e-15
 
     n_points = 2**13 # 20 for sidebands
 
@@ -416,7 +416,7 @@ def plot_osa_spectrum(a_v, sim, pulse, pulse_coh, a_v_aux):
     plt.legend()
     plt.grid(True)
     plt.tight_layout()
-    plt.savefig(f'wvgd_outputs/mk_results_fiber2/100mw/{length}m/osa_spectrum.svg')
+    plt.savefig(f'wvgd_outputs/mk_results_fiber2/80mw/{length}m/osa_spectrum.svg')
     plt.close()
 
 
@@ -794,7 +794,7 @@ if __name__ == '__main__':
     # plt.xlim(0, 2*np.pi)
     plt.legend(loc='upper right')
     plt.grid(True)
-    plt.savefig(f'wvgd_outputs/mk_results_fiber2/100mw/{length}m/db_squeezing.svg')
+    plt.savefig(f'wvgd_outputs/mk_results_fiber2/80mw/{length}m/db_squeezing.svg')
     plt.close()
     
     print(f"Maximum Squeezing: {np.min(squeezing_dB - sqz_dB_offset):.2f} dB")
